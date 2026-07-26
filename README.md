@@ -1,2 +1,2 @@
-# Major-Project-1
-This is my first major project .
+# Minor-Project-1
+This is my first minor project .
